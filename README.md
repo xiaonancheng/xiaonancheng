@@ -10,7 +10,6 @@
   - https://www.cnblogs.com/xiaonancheng
 
 
-![Visitor Count](https://profile-counter.glitch.me/xiaonancheng/count.svg)
 
 ![Metrics](/github-metrics.svg)
 
