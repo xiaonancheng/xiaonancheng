@@ -9,6 +9,7 @@
   - https://gitee.com/dragonlord
   - https://www.cnblogs.com/xiaonancheng
 # About My Github
+![](https://komarev.com/ghpvc/?username=xiaonancheng)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xiaonancheng&layout=compact)](https://github.com/xiaonancheng/github-readme-stats)
 
