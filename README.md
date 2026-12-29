@@ -10,7 +10,9 @@
   - https://www.cnblogs.com/xiaonancheng
 # About My Github
 ![](https://komarev.com/ghpvc/?username=xiaonancheng)
-
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=xiaonancheng)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xiaonancheng)
+![Metrics](https://metrics.lecoq.io/xiaonancheng?template=classic&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&config.timezone=Etc%2FGMT-8)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=xiaonancheng&layout=compact)](https://github.com/xiaonancheng/github-readme-stats)
 
 ![Christmas's GitHub stats](https://github-readme-stats.vercel.app/api?username=xiaonancheng&show_icons=true&theme=tokyonight)
