@@ -13,6 +13,13 @@
 ![Metrics](/github-metrics.svg)
 
 ![trophy](https://github-profile-trophy.vercel.app/?username=xiaonancheng)
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaonancheng/xiaonancheng/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xiaonancheng/xiaonancheng/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xiaonancheng/xiaonancheng/output/github-contribution-grid-snake.svg">
+</picture>
 # About My Github
 ![](https://komarev.com/ghpvc/?username=xiaonancheng)
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=xiaonancheng)
