@@ -8,6 +8,7 @@
 - Other websites:
   - https://gitee.com/dragonlord
   - https://www.cnblogs.com/xiaonancheng
+![Metrics](/github-metrics.svg)
 # About My Github
 ![](https://komarev.com/ghpvc/?username=xiaonancheng)
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=xiaonancheng)
